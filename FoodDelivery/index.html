@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Delivery App</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+</head>
+<body>
+
+    <!-- Mobile Outline Container -->
+    <div class="mobile-frame">
+        <div class="notch"></div>
+        <div class="mobile-content">
+
+            <!-- 1. Splash Screen -->
+            <div id="splash-screen" class="screen active">
+                <div class="splash-center">
+                    <img src="1Animate.jpg" alt="Delicious Food" class="splash-img">
+                    <h1>Food Flow</h1>
+                    <p>Delicious Fast</p>
+                    <div class="indicator-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Onboarding 1 -->
+            <div id="slide-1" class="screen">
+                <img src="Restaurant1-slide.jpg" alt="Discover Restaurants" class="slide-img">
+                <h2>Discover Restaurants</h2>
+                <p>Find the best local spots around your location instantly.</p>
+                <div class="indicator-dots">
+                    <span class="dot"></span>
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                </div>
+                <button class="next-btn" onclick="goToSlide('slide-2')">Next</button>
+            </div>
+
+            <!-- 3. Onboarding 2 -->
+            <div id="slide-2" class="screen">
+                <img src="2slide.jpg" alt="Fresh Quality Food" class="slide-img">
+                <h2>Fresh Quality Food</h2>
+                <p>Taste the best quality food prepared by top chefs.</p>
+                <div class="indicator-dots">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot active"></span>
+                </div>
+                <button class="next-btn" onclick="goToSlide('slide-3')">Next</button>
+            </div>
+
+            <!-- 4. Onboarding 3 -->
+            <div id="slide-3" class="screen">
+                <img src="3slide.jpg" alt="Fast Delivery" class="slide-img">
+                <h2>Fast Delivery</h2>
+                <p>Get your favorite meals delivered to your doorstep in minutes.</p>
+                <button class="next-btn" onclick="goToSlide('login-screen')">Get Started</button>
+            </div>
+
+            <!-- 5. Login Screen -->
+            <div id="login-screen" class="screen">
+                <div class="profile-placeholder">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <img src="1Animate.jpg" alt="Delicious Food" class="splash-img">
+                <h2>Welcome to Food Flow</h2>
+                <h5>Log in to continue ordering</h5>
+                
+                <div class="tab-toggle">
+                    <button class="tab-btn active">Log In</button>
+                    <button class="tab-btn">Sign Up</button>
+                </div>
+
+                <form onsubmit="handleLogin(event)">
+                    <div class="input-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Password</label>
+                        <div class="password-field">
+                            <input type="password" id="password" placeholder="Enter password" required>
+                            <i class="fa-solid fa-eye" id="togglePassword" onclick="togglePass()"></i>
+                        </div>
+                    </div>
+                    <a href="#" class="forgot-pass">Forgot Password?</a>
+                    <button type="submit" class="primary-btn">Login</button>
+                </form>
+
+                <div class="or-divider"><span>or continue with</span></div>
+
+                <div class="social-login">
+                    <button class="social-btn"><i class="fa-brands fa-google">  </i> Continue with Google</button>
+                    <button class="social-btn"><i class="fa-brands fa-facebook"></i> Continue with Facebook</button>
+                </div>
+            </div>
+
+            
+
+        
+<!-- 7. Bottom Navigation (Appears after login) -->
+        <nav id="end-nav" class="active">
+      <a href="home.html" class="nav-link active"><i class="fa-solid fa-house"></i>🏠</a>
+      <a href="order.html" class="nav-link"><i class="fa-solid fa-clock"></i>⏰</a>
+      <a href="order2.html" class="nav-link"><i class="fa-solid fa-clock">⏰</i></a>
+      <a href="chats.html" class="nav-link"><i class="fa-solid fa-credit-card"></i>💳</a>
+      <a href="profile.html" class="nav-link"><i class="fa-solid fa-user"></i>👤</a>
+        </nav>
+
+    </div>
+
+    </div>
+    
+
+
+    
+
+    <script src="script.js"></script>
+</body>
+</html>

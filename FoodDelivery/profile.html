@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Mobile Outline Container -->
+    <div class="mobile-frame">
+        <div class="notch"></div>  
+         
+
+        <div class="mobile-container">
+        <!-- Top Heading Orange Card -->
+        <div class="orange-card">
+            <h1>Profile</h1>
+        </div>
+
+        <!-- Manage Account Section -->
+        <div class="manage-account-section">
+            <h2 class="section-title">Manage your Account</h2>
+            
+            <!-- User Info Card -->
+            <div class="user-card">
+                <img src="Humanlogo.jpg" alt="User Avatar" class="avatar-black-white">
+                <div class="user-details">
+                    <h3>selva</h3>
+                    <p class="email">selva@example.com</p>
+                    <button class="premium-btn">Premium Member</button>
+                </div>
+            </div>
+
+            <!-- Stats Dashboard Counter -->
+            <div class="stats-container">
+                <div class="stat-item">
+                    <span class="stat-count">24</span>
+                    <span class="stat-label">Orders</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-count">12</span>
+                    <span class="stat-label">Favourites</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-count">420</span>
+                    <span class="stat-label">Sent</span>
+                </div>
+            </div>
+
+            <!-- Interactive Core Navigation Tabs -->
+            <div class="tabs-navigation">
+                <button class="tab-btn active" onclick="switchTab(event, 'orders-tab')">Orders</button>
+                <button class="tab-btn" onclick="switchTab(event, 'address-tab')">Address</button>
+                <button class="tab-btn" onclick="switchTab(event, 'payments-tab')">Payments</button>
+            </div>
+
+            <!-- Dynamic Tab Content Displays -->
+            <div class="tab-contents">
+                <!-- Orders View Container (3 Items) -->
+                <div id="orders-tab" class="tab-panel active">
+                    <div class="data-row">
+                        <img src="ProfileO1.jpg" alt="Pizza" class="mini-logo">
+                        <div class="row-info">
+                            <h4>PizzaPalace</h4>
+                            <p>#ORD-2026 • <span class="auto-date">Today</span></p>
+                        </div>
+                        <span class="row-action price">₹21.99</span>
+                    </div>
+                    <div class="data-row">
+                        <img src="ProfileO1.jpg" alt="Pizza" class="mini-logo">
+                        <div class="row-info">
+                            <h4>sushi Combo</h4>
+                            <p>#ORD-2025 • <span class="auto-date">Yesterday</span></p>
+                        </div>
+                        <span class="row-action price">₹21.99</span>
+                    </div>
+                    <div class="data-row">
+                        <img src="ProfileO1.jpg" alt="Pizza" class="mini-logo">
+                        <div class="row-info">
+                            <h4>Burger </h4>
+                            <p>#ORD-2024 • 05 Jul 2026</p>
+                        </div>
+                        <span class="row-action price">₹299</span>
+                    </div>
+                </div>
+
+                <!-- Address View Container (3 Items) -->
+                <div id="address-tab" class="tab-panel">
+                    <div class="data-row">
+                        <div class="row-info">
+                            <h4>Home</h4>
+                            <p>123 Main Street, Chennai, India</p>
+                        </div>
+                        <span class="row-action edit-text">Edit</span>
+                    </div>
+                    <div class="data-row">
+                        <div class="row-info">
+                            <h4>Office</h4>
+                            <p>Tech Park, OMR, Chennai, India</p>
+                        </div>
+                        <span class="row-action edit-text">Edit</span>
+                    </div>
+                    <div class="data-row">
+                        <div class="row-info">
+                            <h4>Other</h4>
+                            <p>45, Beach Road, Pondicherry, India</p>
+                        </div>
+                        <span class="row-action edit-text">Edit</span>
+                    </div>
+                </div>
+
+                <!-- Payments View Container (2 Items) -->
+                <div id="payments-tab" class="tab-panel">
+                    <div class="data-row">
+                        <img src="Profilepaymentlogo.jpg" alt="Visa" class="mini-logo">
+                        <div class="row-info">
+                            <h4>VISA ...124</h4>
+                        </div>
+                        <span class="row-action edit-text">Edit</span>
+                    </div>
+                    <div class="data-row">
+                        <img src="Profilepaymentlogo.jpg" alt="Mastercard" class="mini-logo">
+                        <div class="row-info">
+                            <h4>Mastercard ...987</h4>
+                        </div>
+                        <span class="row-action edit-text">Edit</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Profile Settings Submenu Links -->
+            <div class="settings-list">
+
+                <h4>ACCOUNT</h4>
+                <div class="setting-item">
+                    <img src="Personalinfo.jpg" alt="Profile" class="menu-icon">
+                    <div class="setting-text">
+                        <h4>Personal Info</h4>
+                        <p>Edit your Personal information</p>
+                    </div>
+                </div>
+                <div class="setting-item">
+                    <img src="Notification.jpg" alt="Notification" class="menu-icon">
+                    <div class="setting-text">
+                        <h4>Notifications</h4>
+                        <p>Edit your Manage Notifications Settings</p>
+                    </div>
+                </div>
+                <div class="setting-item">
+                    <img src="heartlogo.jpg" alt="Favourites" class="menu-icon">
+                    <div class="setting-text">
+                        <h4>Favourites</h4>
+                        <p>View your Favourite restaurants</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Support & Platform Administration -->
+            <div class="support-section">
+                <h3 class="support-heading">SUPPORT</h3>
+                <div class="setting-item">
+                    <img src="Question.jpg" alt="Help" class="menu-icon">
+                    <div class="setting-text">
+                        <h4>Help & Center</h4>
+                        <p>Get Helps & Center</p>
+                    </div>
+                </div>
+                <div class="setting-item">
+                    <img src="Settings.jpg" alt="Settings" class="menu-icon">
+                    <div class="setting-text">
+                        <h4>Settings</h4>
+                        <p>App Reference & Settings</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Exit Trigger Action -->
+            <div class="logout-container">
+                <button class="logout-btn" onclick="logoutAction()">
+                    <span class="logout-symbol"></span>[-> LOGOUT
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+<!-- 7. Bottom Navigation (Appears after login) -->
+        <nav id="end-nav" class="active">
+      <a href="home.html" class="nav-link active"><i class="fa-solid fa-house"></i>🏠</a>
+      <a href="order.html" class="nav-link"><i class="fa-solid fa-clock"></i>⏰</a>
+      <a href="order2.html" class="nav-link"><i class="fa-solid fa-clock">⏰</i></a>
+      <a href="chats.html" class="nav-link"><i class="fa-solid fa-credit-card"></i>💳</a>
+      <a href="profile.html" class="nav-link"><i class="fa-solid fa-user"></i>👤</a>
+        </nav>
+    </div>
+
+
+<script src="script.js"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<!-- Mobile Outline Container -->
+    <div class="mobile-frame">
+        <div class="notch"></div>
+
+
+<!-- HOME PAGE -->
+    <div id="home-page" class="page active">
+        <div class="header">
+            <h2>Popular Items</h2>
+        </div>
+        <br><br>
+        <br><br>
+        <br><br>
+        <div class="scroll-container">
+            <div class="card" onclick="goToPage('product-page')">
+                <div class="card-img-container">
+                    <img src="Burger.jpg" alt="Burger">
+                </div>
+                <h3>Classic Cheese burger</h3>
+                <p>Classic cheese and burger,Fries,colo</p>
+                <div class="price">₹299</div>
+            </div>
+
+            
+            <!-- Additional cards can be added here -->
+        </div>
+    </div>
+
+   
+
+    <!-- PRODUCT DETAIL PAGE -->
+    <div id="product-page" class="page">
+        <div class="header">
+            <button onclick="goToPage('home-page')">Back</button>
+            <h2>Product Details</h2>
+        </div>
+        <div class="content">
+            <img src="Burger.jpg" alt="Burger">
+            <p>Classic Cheeese and Pizza</p>
+            <p>juicy beef patty,mmelted chedder,crisp lettcue,ripe tomato</p>
+            <p>and toggy pickles on tasted seasam bun</p></p>
+            <!-- Ratings -->
+            <div class="ratings-section">
+                <div class="left-side">
+                    <div class="rating-number">4.5</div>
+                    <div class="stars">★★★★☆</div>
+                    <div class="reviews-count">120 reviews</div>
+                </div>
+                <div class="right-side">
+                    <div class="rating-bar"><span>5</span><div class="fill" style="width: 50%;"></div><span>50%</span></div>
+                    <div class="rating-bar"><span>4</span><div class="fill" style="width: 40%;"></div><span>40%</span></div>
+                    <div class="rating-bar"><span>3</span><div class="fill" style="width: 30%;"></div><span>30%</span></div>
+                    <div class="rating-bar"><span>2</span><div class="fill" style="width: 20%;"></div><span>20%</span></div>
+                    <div class="rating-bar"><span>1</span><div class="fill" style="width: 10%;"></div><span>10%</span></div>
+                </div>
+            </div>
+
+            <div class="price-section">₹299</div>
+
+            <!-- Quantity Selector -->
+            <div class="quantity-control">
+                <button onclick="decreaseQty()">-</button>
+                <span id="qty-display">1</span>
+                <button onclick="increaseQty()">+</button>
+            </div>
+
+            <button class="btn btn-order" onclick="goToPage('checkout-page')">Order Now</button>
+            <button class="btn btn-cart" onclick="addToCart()">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- ADD TO CART PAGE -->
+    <div id="cart-page" class="page">
+        <div class="header">
+            <button onclick="goToPage('product-page')">Back</button>
+            <h2>Your Cart</h2>
+        </div>
+        <div class="content">
+            <div class="cart-item">
+                <img src="Activ1.jpg" alt="Pizza">
+                <div class="cart-details">
+                    <h4>Margherita Pizza</h4>
+                    <div class="quantity-control">
+                        <button>-</button>
+                        <span>1</span>
+                        <button>+</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cart-item">
+                <img src="Active2.jpg" alt="Pizza">
+                <div class="cart-details">
+                    <h4>Burger</h4>
+                    <div class="quantity-control">
+                        <button>-</button>
+                        <span>1</span>
+                        <button>+</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cart-item">
+                <img src="post1.jpg" alt="Pizza">
+                <div class="cart-details">
+                    <h4>Sushi</h4>
+                    <div class="quantity-control">
+                        <button>-</button>
+                        <span>1</span>
+                        <button>+</button>
+                    </div>
+                </div>
+            </div>
+
+            
+            <button class="btn btn-primary" onclick="goToPage('checkout-page')">Checkout</button>
+        </div>
+    </div>
+
+    <!-- CHECKOUT PAGE -->
+    <div id="checkout-page" class="page">
+        <div class="header">
+            <button onclick="goToPage('product-page')">Back</button>
+            <h2>Checkout</h2>
+        </div>
+        <div class="content">
+            <div class="delivery-address">
+                <h3>Delivery</h3>
+                <p>3/52 East Street, Virudhunagar</p>
+                <p>Sattur-TK, Uppathur(Post), Umathampatti</p>
+            </div>
+            
+            <div class="order-summary">
+                <img src="summmary.jpg" alt="Item">
+                <div>
+                    <br><br>
+                    <br></br>
+                    <h4>Margherita Pizza</h4>
+                    <p>🕒 Estimated Delivery Time: 20-25 Mins</p>
+                </div>
+            </div>
+            <br><br>
+            <br><br>
+            <br><br>
+            <br><br>
+
+            <button class="btn btn-primary" onclick="goToPage('payment-methods')">Process Payment</button>
+        </div>
+    </div>
+
+    <!-- PAYMENT METHODS PAGE -->
+    <div id="payment-methods" class="page">
+        <div class="header">
+            <button onclick="goToPage('checkout-page')">Back</button>
+            <h2>Payment</h2>
+        </div>
+        <div class="content">
+            <div class="payment-option" onclick="goToPage('card-payment')">
+                <div class="left">Credit/Debit Card</div>
+                <div class="right"><img src="card).jpg" alt="Card"></div>
+            </div>
+            <div class="payment-option">
+                <div class="left">Pay with UPI</div>
+                <div class="right"><img src="UPI.jpg" alt="UPI"></div>
+            </div>
+            <div class="payment-option">
+                <div class="left">Cash on Delivery (COD)</div>
+                <div class="right"><img src="cahondelivery.jpg" alt="COD"></div>
+            </div>
+            <br><br>
+            <br><br>
+            <br><br>
+
+            <button class="btn btn-primary" onclick="goToPage('card-payment')">Pay Now</button>
+        </div>
+    </div>
+
+    <!-- CARD PAYMENT PAGE -->
+    <div id="card-payment" class="page">
+        <div class="header">
+            <button onclick="goToPage('payment-methods')">Back</button>
+            <h2>Card Payment</h2>
+        </div>
+        <div class="content">
+            <div class="card-display">
+                <div class="card-chip"></div>
+                <div class="card-number">•••• •••• •••• 1234</div>
+                <div class="card-holder">VISA / Name</div>
+            </div>
+
+            <input type="text" placeholder="Card Number (e.g., 1234 5678...)">
+            <input type="text" placeholder="Name on Card">
+            <div class="row">
+                <input type="text" placeholder="MM/YY">
+                <input type="text" placeholder="CVV">
+            </div>
+
+            <p class="secure-text">Your card details are encrypted and secure.</p>
+
+            <div class="payment-summary">
+                <p>Payment Summary</p>
+                 <br><br>
+                <div class="row"><span>Item Total</span><span>₹299</span></div>
+                <br><br>
+                <div class="row"><span>Delivery</span><span>Free</span></div>
+                 <br><br>
+                <div class="row"><span>Taxes</span><span>₹30</span></div>
+                 <br><br>
+                <div class="row total"><span>Total Amount</span><span>₹329</span></div>
+            </div>
+
+            <button class="btn btn-primary" onclick="goToPage('success-page')">Pay ₹329</button>
+        </div>
+    </div>
+
+    <!-- SUCCESS PAGE -->
+    <div id="success-page" class="page">
+        <div class="content center">
+            <h2>Payment Successful</h2>
+            <img src="succesful.jpg" alt="Success">
+            <h3>Order Placed Successfully</h3>
+            <p>Your order has been placed successfully. You can track your order status in the app.</p>
+            <p><strong>Order ID: 123456768</strong></p>
+            
+            <button class="btn btn-primary" onclick="goToPage('tracking-page')">Track Order</button>
+            <button class="btn btn-secondary" onclick="goToPage('home-page')">Back to Home</button>
+        </div>
+    </div>
+
+    <!-- TRACKING PAGE -->
+    <div id="tracking-page" class="page">
+        <div class="header">
+            <button onclick="goToPage('success-page')">Back</button>
+            <h2>Track Order</h2>
+        </div>
+        <div class="content">
+            <div id="google-map">
+                <!-- Replace with actual Google Map Embed -->
+                <iframe src="googlemap.jpg" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+
+            <div class="tracking-steps">
+                <div class="step completed">✓ Order Confirmed</div>
+                <div class="step active">Preparing</div>
+                <div class="step">On the Way</div>
+                <div class="step">Delivered</div>
+            </div>
+
+            <div class="delivery-partner">
+                <div class="left">
+                    <img src="Humanlogo.jpg" alt="Partner">
+                    <div>
+                        <h4>Delivery Partner: P.Selvaganesh</h4>
+                        <p>Estimated Arrival: 15:20 mins</p>
+                    </div>
+                </div>
+                <div class="right">
+                    <button class="btn-call">📞 Call</button>
+                </div>
+            </div>
+                
+            <button class="btn btn-primary" onclick="goToPage('success-page')">View Order</button>
+        </div>
+    </div>
+
+
+    
+
+
+
+
+
+
+
+
+<!-- 7. Bottom Navigation (Appears after login) -->
+        <nav id="end-nav" class="active">
+      <a href="home.html" class="nav-link active"><i class="fa-solid fa-house"></i>🏠</a>
+      <a href="order.html" class="nav-link"><i class="fa-solid fa-clock"></i>⏰</a>
+      <a href="order2.html" class="nav-link"><i class="fa-solid fa-clock">⏰</i></a>
+      <a href="chats.html" class="nav-link"><i class="fa-solid fa-credit-card"></i>💳</a>
+      <a href="profile.html" class="nav-link"><i class="fa-solid fa-user"></i>👤</a>
+        </nav>
+    </div>
+
+
+<script src="script.js"></script>
+
+
+</body>
+</html>

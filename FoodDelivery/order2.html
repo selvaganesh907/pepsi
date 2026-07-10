@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Delivery App</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+</head>
+<body>
+
+    <!-- Mobile Outline Container -->
+    <div class="mobile-frame">
+        <div class="notch"></div>
+        <div class="mobile-content">
+          <br><br>
+           
+
+    <div class="order2-container">
+        <!-- Top Heading Section -->
+        <header class="order-header">
+            <h1 class="orderin-var">Order Tracking</h1>
+            <h2 class="track-heading">Track your order</h2>
+        </header>
+         <br><br>
+        <!-- Navigation Tabs -->
+        <nav class="order-tabs">
+            <button class="tab-btn active" id="active-tab">Active (2)</button>
+            <button class="tab-btn" id="post-tab">Post (2)</button>
+        </nav>
+
+        <!-- Dynamic Content Lists -->
+        <main class="order-content">
+            <!-- Active Orders List -->
+            <div class="orders-list active" id="active-orders">
+                <!-- Active Card 1 -->
+                <div class="order-card">
+                    <div class="card-top">
+                        <img src="Activ1.jpg" alt="Pizza Palace" class="mini-image">
+                        <div class="card-center">
+                            <h3>PizzaPalace</h3>
+                            <p>Margherita Pizza,casear salad</p>
+                        </div>
+                        <span class="price">₹21.99</span>
+                    </div>
+                    <h5>Today 2:30Pm</h5>
+                    <div class="card-bottom">
+                        <div class="status-left">
+                            <img src="van.jpg" alt="Car Logo" class="mini-logo">
+                            <span class="status-time">Estimated: 25 mins</span>
+                        </div>
+                        <button class="btn-track">Track</button>
+                    </div>
+                </div>
+
+                <!-- Active Card 2 -->
+                <div class="order-card">
+                    <div class="card-top">
+                        <img src="Active2.jpg" alt="Pizza Palace" class="mini-image">
+                        <div class="card-center">
+                            <h3>Burger House</h3>
+                            <p>Classic Cheese Burger,Fries,colo</p>
+                        </div>
+                        <span class="price">₹299</span>
+                    </div>
+                    <h5>Today 3:15Pm</h5>
+                    <div class="card-bottom">
+                        <div class="status-left">
+                            <img src="van.jpg" alt="Car Logo" class="mini-logo">
+                            <span class="status-time">Estimated: 40 mins</span>
+                        </div>
+                        <button class="btn-track">Track</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Post Orders List -->
+            <div class="orders-list" id="post-orders">
+                <!-- Post Card 1 -->
+                <div class="order-card">
+                    <div class="card-top">
+                        <img src="post1.jpg" alt="Pizza Palace" class="mini-image">
+                        <div class="card-center">
+                            <h3>Sushi Combo</h3>
+                            <p>Sushi rools,Maraco salad</p>
+                        </div>
+                        <span class="price">₹21.99</span>
+                    </div>
+                    <h5>October 12, 1:15Pm</h5>
+                    <div class="card-bottom">
+                        <div class="status-left">
+                            <img src="Delivery2.jpg" alt="Delivered Logo" class="mini-logo">
+                            <span class="status-delivered">Delivered</span>
+                        </div>
+                        <button class="btn-reorder">Reorder</button>
+                    </div>
+                </div>
+
+                <!-- Post Card 2 -->
+                <div class="order-card">
+                    <div class="card-top">
+                        <img src="post21.jpg" alt="Pizza Palace" class="mini-image">
+                        <div class="card-center">
+                            <h3>Veg Bowl</h3>
+                            <p>Quingo bowl green smoothi</p>
+                        </div>
+                        <span class="price">₹21.99</span>
+                    </div>
+                    <h5>September 28, 7:45Pm</h5>
+                    <div class="card-bottom">
+                        <div class="status-left">
+                            <img src="Delivery2.jpg" alt="Delivered Logo" class="mini-logo">
+                            <span class="status-delivered">Delivered</span>
+                        </div>
+                        <button class="btn-reorder">Reorder</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+
+
+
+    <!-- 7. Bottom Navigation (Appears after login) -->
+        <nav id="end-nav" class="active">
+      <a href="home.html" class="nav-link active"><i class="fa-solid fa-house"></i>🏠</a>
+      <a href="order.html" class="nav-link"><i class="fa-solid fa-clock"></i>⏰</a>
+      <a href="order2.html" class="nav-link"><i class="fa-solid fa-clock">⏰</i></a>
+      <a href="chats.html" class="nav-link"><i class="fa-solid fa-credit-card"></i>💳</a>
+      <a href="profile.html" class="nav-link"><i class="fa-solid fa-user"></i>👤</a>
+        </nav>
+    </div>
+
+    </div>
+    
+
+
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
